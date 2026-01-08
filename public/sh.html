@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>수행평가 일정</title>
+    <link rel="stylesheet" href="assets/css/common-nav.css">
+    <link rel="stylesheet" href="assets/css/sh.css">
+</head>
+<body>
+    <div class="nav-container">
+        <a href="index.html" class="nav-btn" aria-label="대시보드로 돌아가기">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+            </svg>
+            돌아가기
+        </a>
+        <a href="schedule.html" class="nav-btn" aria-label="수행평가 일정 보기">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+            </svg>
+            일정 보기
+        </a>
+    </div>
+
+    <section class="hero">
+        <h1 class="headline">수행평가 달력</h1>
+        <p class="subtext">잊지 않도록 일정을 기록하세요 📝</p>
+
+        <form class="schedule-form" id="scheduleForm">
+            <input type="text" id="assessmentName" placeholder="수행평가 이름 (예: 국어 발표)" required />
+            
+            <label for="dueDate">마감 날짜 선택</label>
+            <input type="date" id="dueDate" required />
+            
+            <input type="text" id="subjectName" placeholder="과목 이름 (예: 국어)" required />
+            
+            <button type="submit" class="btn primary">일정 저장하기</button>
+        </form>
+
+        <div class="schedule-container">
+            <h2 style="text-align: left; color: white; margin-bottom: 1rem;">🗓️ 저장된 일정</h2>
+            <div class="schedule-list" id="scheduleList">
+                </div>
+        </div>
+        
+    </section>
+
+    <footer class="footer">© 2025 청운재 앱</footer>
+
+    <script type="module" src="assets/js/sh.js"></script>
+</body>
+</html>

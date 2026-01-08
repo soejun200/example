@@ -1,15 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
-    <script type="module">
-        import { GoogleGenAI } from "@google/genai";
+﻿import { GoogleGenAI } from "@google/genai";
 
         const ai = new GoogleGenAI({ apiKey: "AIzaSyA7txTfUTtTA7cIF87216PA9cG7qBvreLs" });
 
@@ -22,6 +11,3 @@
         }
 
         main();
-
-    </script>
-</html>

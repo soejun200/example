@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllOfUs - 로그인</title>
+    <link rel="stylesheet" href="assets/css/common-nav.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+    <div class="nav-container" style="justify-content: center; margin-bottom: 20px;">
+        <a href="index.html" class="nav-btn" aria-label="홈으로 돌아가기">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+            </svg>
+            홈으로
+        </a>
+    </div>
+
+    <div class="login-container">
+        <div class="logo">
+            <h1>AllOfUs</h1>
+        </div>
+        
+        <div id="user-info" class="hidden"></div>
+        
+        <div class="input-group">
+            <input type="email" placeholder="이메일" id="email">
+        </div>
+        
+        <div class="input-group">
+            <input type="password" placeholder="비밀번호" id="password">
+        </div>
+        
+        <button class="login-btn" id="login">로그인</button>
+        
+        <div class="divider">
+            <span>또는</span>
+        </div>
+        
+        <div class="signup-link">
+            계정이 없으신가요? <a href="sign.html">회원가입</a>
+        </div>
+    </div>
+
+    <script type="module" src="assets/js/login.js"></script>
+</body>
+</html>

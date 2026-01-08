@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AllOfUs - 로그인</title>
-    <style>
-        * {
+﻿* {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -134,37 +127,3 @@
                 font-size: 36px;
             }
         }
-    </style>
-</head>
-<body>
-    <div class="login-container">
-        <div class="logo">
-            <h1>AllOfUs</h1>
-        </div>
-        
-        <div class="input-group">
-            <input type="email" placeholder="아이디" id="username">
-        </div>
-        
-        <div class="input-group">
-            <input type="password" placeholder="비밀번호" id="password">
-        </div>
-        
-        <div class="input-group">
-            <input type="text" placeholder="학번" id="student-id">
-        </div>
-        
-        <button class="login-btn">로그인</button>
-        
-        <div class="divider">
-            <span>또는</span>
-        </div>
-        
-        <div class="signup-link">
-            계정이 없으신가요? <a href="sign.html">회원가입</a>
-        </div>
-    </div>
-    <script type="module" src="/login.js"></script>
-    <script type="module" src="/kakologin.js"></script>
-</body>
-</html>

@@ -1,0 +1,89 @@
+﻿.nav-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 15px;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 10px;
+}
+
+.nav-btn,
+.back-button,
+.nav-button,
+.home-button,
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0.15) 100%);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-family: inherit;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.nav-btn:hover,
+.back-button:hover,
+.nav-button:hover,
+.home-button:hover,
+.back-link:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.25) 100%);
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.nav-btn:active,
+.back-button:active,
+.nav-button:active,
+.home-button:active,
+.back-link:active {
+    transform: translateY(0);
+}
+
+.nav-btn svg,
+.back-button svg,
+.nav-button svg,
+.home-button svg {
+    width: 16px;
+    height: 16px;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 0 8px;
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .nav-btn,
+    .back-button,
+    .nav-button,
+    .home-button,
+    .back-link {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-btn,
+    .back-button,
+    .nav-button,
+    .home-button,
+    .back-link {
+        padding: 7px 14px;
+        font-size: 12px;
+    }
+}
+

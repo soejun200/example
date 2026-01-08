@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>교실 대여 - AllOfUs</title>
+  <link rel="stylesheet" href="assets/css/common-nav.css">
+  <link rel="stylesheet" href="assets/css/class.css">
+</head>
+<body>
+  <div class="nav-container">
+    <button onclick="history.back()" class="nav-btn">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+        </svg>
+        뒤로가기
+    </button>
+    <a href="index.html" class="nav-btn">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+        </svg>
+        홈으로
+    </a>
+  </div>
+  <div class="header">
+    <div class="logo">AllOfUs</div>
+    <div class="school-name">경희고등학교</div>
+  </div>
+
+  <div class="main-container">
+    <div class="floor-selector-card">
+      <label for="floorSelect">층 선택:</label>
+      <select id="floorSelect">
+        <option value="2">2층</option>
+        <option value="3">3층</option>
+        <option value="4">4층</option>
+        <option value="5">5층</option>
+      </select>
+    </div>
+
+    
+    <div id="floor-2" class="floor-card" data-floor="2">
+      <h1 class="floor-title">2층</h1>
+      <div class="floor-canvas" data-floor="2">
+        <div class="room" data-room-id="U-행정실" data-name="행정실(4.85)" style="left:13.0%; top:3.75%; width:12.857143%; height:35%;">행정실</div>
+        <div class="room" data-room-id="U-탕비실" data-name="탕비실(4.85)" style="left:26.357143%; top:3.75%; width:12.857143%; height:35%;">탕비실</div>
+        <div class="room" data-room-id="U-3gd" data-name="3gd교무실(4.85)" style="left:39.714286%; top:3.75%; width:15.357143%; height:35%;">3학년 교무실</div>
+        <div class="room clickable" data-room-id="U-031" data-name="3-1(4.85)" style="left:55.571428%; top:3.75%; width:13.857143%; height:35%;">3-1</div>
+        <div class="room clickable" data-room-id="U-032" data-name="3-2(4.85)" style="left:70.857143%; top:3.75%; width:13.857143%; height:35%;">3-2</div>
+        <div class="room clickable" data-room-id="U-033" data-name="3-3(4.85)" style="left:86.142857%; top:3.75%; width:calc(13.857143% - 0.5%); height:35%;">3-3</div>
+
+        <div class="room" data-room-id="U-1교무실" data-name="1교무실" style="left:13.0%; top:61.25%; width:33.014285%; height:35%;">제 1교무실</div>
+        <div class="area" data-area-type="stair" data-name="계단(3.0)" style="left:46.507143%; top:70.25%; width:8.571429%; height:35%">계단</div>
+        <div class="room clickable" data-room-id="U-036" data-name="2-8(4.85)" style="left:55.571428%; top:61.25%; width:13.857143%; height:35%;">2-8</div>
+        <div class="room clickable" data-room-id="U-035" data-name="2-7(4.85)" style="left:70.857143%; top:61.25%; width:13.857143%; height:35%;">2-7</div>
+        <div class="room clickable" data-room-id="U-034" data-name="2-6(4.85)" style="left:86.142857%; top:61.25%; width:calc(13.857143% - 0.5%); height:35%;">2-6</div>
+      </div>
+    </div>
+
+    
+    <div id="floor-3" class="floor-card" data-floor="3" hidden>
+      <h1 class="floor-title">3층</h1>
+      <div class="floor-canvas" data-floor="3">
+        <div class="room" data-room-id="U-01CH" data-name="제 1청운제(14.4)" style="left:13.0%; top:3.75%; width:41.142857%; height:35%;">제 1청운제</div>
+        <div class="room clickable" data-room-id="U-037" data-name="3-7(4.85)" style="left:55.571428%; top:3.75%; width:13.857143%; height:35%;">3-7</div>
+        <div class="room clickable" data-room-id="U-038" data-name="3-8(4.85)" style="left:70.857143%; top:3.75%; width:13.857143%; height:35%;">3-8</div>
+        <div class="room clickable" data-room-id="U-025" data-name="2-5(4.85)" style="left:86.142857%; top:3.75%; width:calc(13.857143% - 0.5%); height:35%;">2-5</div>
+
+        <div class="room" data-room-id="U-상담" data-name="상담(4.57)" style="left:13.0%; top:45.25%; width:13.057143%; height:51%;">상담</div>
+        <div class="room" data-room-id="U-세미나" data-name="세미나실(2.6)" style="left:26.485714%; top:61.25%; width:6.042857%; height:35%;">세미나실</div>
+        <div class="room" data-room-id="U-교장" data-name="교장실(4.57)" style="left:32.957142%; top:61.25%; width:13.057143%; height:35%;">교장실</div>
+        <div class="area" data-area-type="U-계단" data-name="계단(3.0)" style="left:46.507143%; top:70.25%; width:8.571429%; height:35%">계단</div>
+        <div class="room clickable" data-room-id="U-028" data-name="2-8(4.85)" style="left:55.571428%; top:61.25%; width:13.857143%; height:35%;">2-8</div>
+        <div class="room clickable" data-room-id="U-027" data-name="2-7(4.85)" style="left:70.857143%; top:61.25%; width:13.857143%; height:35%;">2-7</div>
+        <div class="room clickable" data-room-id="U-026" data-name="2-6(4.85)" style="left:86.142857%; top:61.25%; width:calc(13.857143% - 0.5%); height:35%;">2-6</div>
+      </div>
+    </div>
+
+    
+    <div id="floor-4" class="floor-card" data-floor="4" hidden>
+      <h1 class="floor-title">4층</h1>
+      <div class="floor-canvas" data-floor="4">
+        <div class="room" data-room-id="U-5계단" data-name="5계단(6.43)" style="left:27.642858%; top:-6.75%; width:5.785%; height:35%;">계단</div>
+        <div class="room clickable" data-room-id="U-024" data-name="2-4(4.85)" style="left:40.28571355%; top:3.75%; width:13.857143%; height:35%;">2-4</div>
+        <div class="room clickable" data-room-id="U-023" data-name="2-3(4.85)" style="left:55.571428%; top:3.75%; width:13.857143%; height:35%;">2-3</div>
+        <div class="room clickable" data-room-id="U-022" data-name="2-2(4.85)" style="left:70.857143%; top:3.75%; width:13.857143%; height:35%;">2-2</div>
+        <div class="room clickable" data-room-id="U-021" data-name="2-1(4.85)" style="left:86.142857%; top:3.75%; width:calc(13.857143% - 0.5%); height:35%;">2-1</div>
+
+        <div class="room" data-room-id="U-2gd" data-name="2gd교무실(6.43)" style="left:27.642858%; top:61.25%; width:18.371429%; height:35%;">2학년 교무실</div>
+        <div class="area" data-area-type="U-메인계단" data-name="메인계단(3.0)" style="left:46.507143%; top:70.25%; width:8.571429%; height:35%">계단</div>
+        <div class="room clickable" data-room-id="U-011" data-name="1-1(4.85)" style="left:55.571428%; top:61.25%; width:13.857143%; height:35%;">1-1</div>
+        <div class="room clickable" data-room-id="U-012" data-name="1-2(4.85)" style="left:70.857143%; top:61.25%; width:13.857143%; height:35%;">1-2</div>
+        <div class="room clickable" data-room-id="U-013" data-name="1-3(4.85)" style="left:86.142857%; top:61.25%; width:calc(13.857143% - 0.5%); height:35%;">1-3</div>
+      </div>
+    </div>
+
+    
+    <div id="floor-5" class="floor-card" data-floor="5" hidden>
+      <h1 class="floor-title">5층</h1>
+      <div class="floor-canvas" data-floor="5">
+        <div class="room" data-room-id="U-5계단" data-name="5계단(6.43)" style="left:2%; top:-6.75%; width:9.785%; height:35%;">계단</div>
+        <div class="room clickable" data-room-id="U-014" data-name="1-4(4.85)" style="left:13.964966%; top:3.75%; width:19.177541%; height:35%;">1-4</div>
+        <div class="room clickable" data-room-id="U-015" data-name="1-5(4.85)" style="left:35.119573%; top:3.75%; width:19.177541%; height:35%;">1-5</div>
+        <div class="room clickable" data-room-id="U-016" data-name="1-6(4.85)" style="left:56.274180%; top:3.75%; width:19.177541%; height:35%;">1-6</div>
+        <div class="room" data-room-id="U-컴퓨터실" data-name="컴퓨터실(5.86)" style="left:77.428786%; top:3.75%; width:calc(23.171214% - 1.977066%); height:35%;">컴퓨터실</div>
+
+        <div class="room" data-room-id="U-1gdA" data-name="1gd교무실(4.85)" style="left:1%; top:61.25%; width:12%; height:35%;">1학년 교무실</div>
+        <div class="room clickable" data-room-id="U-1gdB" data-name="1gd교무실(4.85)" style="left:13.964966%; top:61.25%; width:19.177541%; height:35%;">1학년 교무실</div>
+        <div class="room clickable" data-room-id="U-018" data-name="1-8(4.85)" style="left:35.119573%; top:61.25%; width:19.177541%; height:35%;">1-8</div>
+        <div class="room clickable" data-room-id="U-017" data-name="1-7(4.85)" style="left:56.274180%; top:61.25%; width:19.177541%; height:35%;">1-7</div>
+        <div class="room" data-room-id="U-03CH" data-name="제 3청운재(5.86)" style="left:77.428786%; top:61.25%; width:calc(23.171214% - 1.977066%); height:35%;">제 3청운재</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="bookingModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      <div class="modal-titlebar" id="modalTitle">교실 예약</div>
+
+      <div class="modal-head">
+        <select id="startTime"><option value="" selected disabled>시작 시간</option></select>
+        <select id="endTime"><option value="" selected disabled>종료 시간</option></select>
+      </div>
+
+      <div class="modal-actions">
+        <label for="reason">예약 사유:</label>
+        <textarea id="reason" placeholder="예약 사유를 입력하세요"></textarea>
+        <button id="reserveBtn">예약하기</button>
+      </div>
+
+      <div class="timetable-wrap"><div id="timetable" class="timetable"></div></div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/class.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>오늘의 학습 계획 - 페이지 분배 플래너</title>
+    
+    <link rel="stylesheet" href="assets/css/common-nav.css">
+    <link rel="stylesheet" href="assets/css/study.css">
+</head>
+<body>
+    <div class="nav-container">
+        <a href="index.html" class="nav-btn" aria-label="대시보드로 돌아가기">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+            </svg>
+            돌아가기
+        </a>
+        <a href="schedule.html" class="nav-btn" aria-label="수행평가 일정 보기">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+            </svg>
+            일정 보기
+        </a>
+    </div>
+
+    <section class="hero">
+        <h1 class="headline">오늘의 학습 계획</h1>
+        <p class="subtext">하루의 목표를 세워보세요 ✍️</p>
+
+        <div class="tab-container">
+            <button class="tab-btn active" onclick="switchTab('manual')">직접 작성</button>
+            <button class="tab-btn" onclick="switchTab('calculate')">📊 페이지 분배 계산</button>
+        </div>
+
+        <form class="plan-form" id="planForm">
+            <div class="form-section active" id="manualSection">
+                <input type="text" id="subject" placeholder="공부할 과목을 입력하세요" required data-required="true" />
+                <input type="text" id="content" placeholder="공부할 내용을 입력하세요" required data-required="true" />
+                <button type="submit" class="btn primary">저장하기</button>
+            </div>
+
+            <div class="form-section" id="calculateSection">
+                <input type="text" id="calcSubject" placeholder="과목 이름 (예: 미적분학)" data-required="true" />
+                <input type="number" id="startPage" placeholder="시작 페이지 (예: 10)" min="1" data-required="true" />
+                <input type="number" id="endPage" placeholder="마지막 페이지 (예: 300)" min="1" data-required="true" />
+                <input type="number" id="studyDays" placeholder="총 학습 기간 (일수, 예: 7)" min="1" data-required="true" />
+                <label for="startDate" style="display:block; text-align:left; color: rgba(255,255,255,0.9); margin: 0.5rem 0 0.2rem; font-weight:600;">시작 날짜</label>
+                <input type="date" id="startDate" data-required="true" />
+                
+                <button type="button" class="btn ai-btn" id="calculateBtn" onclick="calculatePlan()">
+                    📊 학습량 분배하기
+                </button>
+
+                <div class="loading" id="loading">
+                    </div>
+            </div>
+        </form>
+
+        <div class="saved-plans" id="savedPlans"></div>
+    </section>
+
+    <footer class="footer">© 2025 청운재 앱</footer>
+
+    <script type="module" src="assets/js/study.js"></script>
+</body>
+</html> 

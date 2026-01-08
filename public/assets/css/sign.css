@@ -1,0 +1,81 @@
+﻿body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .max-w-md {
+        max-width: 32rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+
+    .max-w-md {
+        max-width: 100%;
+    }
+
+    .p-8 {
+        padding: 2rem 1.5rem;
+    }
+
+    .text-4xl {
+        font-size: 2rem;
+    }
+
+    .p-3 {
+        padding: 0.65rem;
+    }
+
+    .text-sm {
+        font-size: 0.825rem;
+    }
+
+    .grid-cols-3 {
+        gap: 0.5rem;
+    }
+}
+
+
+@media (max-width: 480px) {
+    body {
+        padding: 0.5rem;
+    }
+
+    .p-8 {
+        padding: 1.5rem 1rem;
+    }
+
+    .text-4xl {
+        font-size: 1.75rem;
+    }
+
+    .p-3 {
+        padding: 0.6rem;
+        font-size: 0.875rem;
+    }
+
+    .text-sm {
+        font-size: 0.75rem;
+    }
+
+    .mb-6 {
+        margin-bottom: 1rem;
+    }
+
+    .mb-8 {
+        margin-bottom: 1.5rem;
+    }
+
+    .gap-4 {
+        gap: 0.75rem;
+    }
+
+    .gap-3 {
+        gap: 0.5rem;
+    }
+}

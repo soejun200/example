@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllOfUs - 대시보드</title>
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">AllOfUs</div>
+        <div class="school-name">경희고등학교</div>
+        <div class="header-right">
+            <a href="login.html" class="header-btn" id="login-btn">로그인</a>
+            
+            <div class="user-menu" id="user-menu" style="display: none;">
+                <div class="user-name" id="user-name">사용자님</div>
+                <div class="dropdown-menu">
+                    <button class="dropdown-item logout-btn" id="logout-btn">🚪 로그아웃</button>
+                    <a href="my-reservations.html" class="dropdown-item">📋 최근 기록</a>
+                    <a href="profile.html" class="dropdown-item">👤 내정보 수정</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="welcome-section">
+            <h1 class="welcome-text" id="welcome-title">
+                요즘 학생들의<br>
+                <span class="highlight">필수템.</span>
+            </h1>
+            <p class="date-text" id="date-display">오늘은 11월 7일</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card card-seat" onclick="handleNavigation('bc.html')">
+                <div class="card-content">
+                    <div class="card-icon">🎫</div>
+                    <span class="badge">NEW</span>
+                    <h2 class="card-title">청운재 좌석 예약</h2>
+                    <p class="card-subtitle" id="seat-subtitle">로그인 해주세요.</p>
+                </div>
+                <div class="card-footer">지금 예약하기</div>
+            </div>
+
+            <div class="card card-room" onclick="handleNavigation('class.html')">
+                <div class="card-content">
+                    <div class="card-icon">🏫</div>
+                    <span class="badge">POPULAR</span>
+                    <h2 class="card-title">교실 대여</h2>
+                    <p class="card-subtitle" id="room-subtitle">로그인 해주세요.</p>
+                </div>
+                <div class="card-footer">예약 가능 교실 보기</div>
+            </div>
+
+            <div class="card card-schedule" onclick="handleNavigation('sh.html')">
+                <div class="card-content">
+                    <div class="card-icon">📅</div>
+                    <span class="badge">ESSENTIAL</span>
+                    <h2 class="card-title">수행평가 일정</h2>
+                    <p class="card-subtitle" id="assignment-subtitle">로그인 해주세요.</p>
+                </div>
+                <div class="card-footer">일정 확인하기</div>
+            </div>
+
+            <div class="card card-study special-card" onclick="handleNavigation('study.html')">
+                <div class="card-content">
+                    <div class="card-icon">✨</div>
+                    <span class="badge">HOT</span>
+                    <h2 class="card-title">학습 계획 나누기</h2>
+                    <p class="card-subtitle">친구들과 함께 효율적으로 공부하세요</p>
+                </div>
+                <div class="card-footer">계획 만들기</div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="assets/js/index.js"></script>
+</body>
+</html>
